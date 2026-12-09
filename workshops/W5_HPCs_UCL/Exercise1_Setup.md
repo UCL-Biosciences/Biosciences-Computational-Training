@@ -57,7 +57,7 @@ Visual Studio Code offers a more intuitive way of navigating file systems, as we
 Older versions of VSC, specifically 1.9.8 or below can integrate with the cluster through the following [instructions](https://hpc.cs.ucl.ac.uk/software/index.html).
 
 #### New versions of VSC (>1.9.8)
-It is possible to use more recent versions of VSC, however this requires further tweaking to your local environment through the following [walkthrough](https://github.com/UCL-Biosciences/Biosciences-Computational-Training/blob/jayChanges/workshops/W5_HPCs_UCL/VSCodeWalkthrough.md).
+It is possible to use more recent versions of VSC, however this requires further tweaking to your local environment through the following [walkthrough](https://github.com/UCL-Biosciences/Biosciences-Computational-Training/blob/main/workshops/W5_HPCs_UCL/VSCodeWalkthrough.md).
 
 ## Clone your git repository
 In Visual Studio Code, you can clone repositories by clicking on the `Source Control` extension, click `Clone Repository` > `Clone from Github`. This should show you a list of github repositories you can clone. If it doesn't, you might not be logged into Github in VSC. Log in by clicking the accounts button (bottom left of VSC, a head and shoulders icon in a circle, above the gear/settings sign) and logging into github.
