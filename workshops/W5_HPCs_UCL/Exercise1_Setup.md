@@ -53,6 +53,9 @@ This is how you can access an HPC from the command line and start some simple ac
 Visual Studio Code offers a more intuitive way of navigating file systems, as we have seen in previous weeks. VSC can also log in to HPCs, allowing you to browse files, edit code and run commands within the interface. This provides an alternative to connecting to the cluster through a terminal session, and subsequently editing files with text editors such as nano and vim.
 
 ### Setting up VSC
+
+> **Training Reflection**. In the class, the older versions of VSC connected to the HPC using the method below. The newer versions didn't. I would not suggest trying to connect newer versions of VSC until the CS HPC is updated.
+
 #### Older versions of VSC (<= 1.9.8)
 Older versions of VSC, specifically 1.9.8 or below can integrate with the cluster through the following [instructions](https://hpc.cs.ucl.ac.uk/software/index.html).
 
@@ -65,7 +68,6 @@ In Visual Studio Code, you can clone repositories by clicking on the `Source Con
 > Command line equivalent: clone your repository: `git clone https://github.com/YOUR-REPO-PATH` (remember to change the path to your repository, this path can be found via the Github webapp)
 
 <img width="942" height="408" alt="image" src="https://github.com/user-attachments/assets/4c3f2478-6d98-47b2-b17e-1f3b9f381ef2" />
-
 
 
 Why wouldn't we just copy over the relevant files??
